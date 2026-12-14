@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "windows-3.1.14-activation",
+      "revision": 1,
+      "kind": "update",
+      "title": {
+        "ar": "تم حل مشكلة التفعيل في شنب لويندوز",
+        "en": "SHANAB for Windows activation issue fixed"
+      },
+      "body": {
+        "ar": "أصلحنا في الإصدار 3.1.14 مشكلة الاتصال اللي كانت تمنع بعضكم من تفعيل شنب. نعتذر لكم عن الإزعاج، ونشكركم على صبركم.\n\nإذا كنت في شاشة التفعيل، اضغط أيقونة التحديث أعلى النافذة، ثم اختر «تنزيل التحديث» وبعدها «إعادة التشغيل والتثبيت». بعد التحديث استخدم نفس كود التفعيل.",
+        "en": "Version 3.1.14 fixes a connection issue that prevented some customers from activating SHANAB. We apologize for the inconvenience and appreciate your patience.\n\nOn the activation screen, use the update icon at the top of the window to download the update, restart and install it. You can use the same activation code."
+      },
+      "startsAt": "2026-12-14T16:34:18.143Z",
+      "expiresAt": null
+    },
+    {
       "id": "windows-3.1.13-4k",
       "revision": 1,
       "kind": "update",
