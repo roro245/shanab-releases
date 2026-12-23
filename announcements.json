@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "windows-3.1.15-quality",
+      "revision": 1,
+      "kind": "update",
+      "title": {
+        "ar": "تحديث جديد لجودة الفيديو",
+        "en": "New video quality update"
+      },
+      "body": {
+        "ar": "نزلت طريقة الجودة الجديدة في شنب. نعتذر لكم عن التأخير، وشكرًا لصبركم.",
+        "en": "SHANAB’s new video quality update is here. We apologize for the delay and appreciate your patience."
+      },
+      "startsAt": "2026-12-23T17:25:18.635Z",
+      "expiresAt": null
+    },
+    {
       "id": "windows-3.1.14-activation",
       "revision": 1,
       "kind": "update",
