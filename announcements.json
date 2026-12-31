@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "windows-temporary-outage-20261231",
+      "revision": 1,
+      "kind": "news",
+      "title": {
+        "ar": "فيه عطل مؤقت",
+        "en": "Temporary outage"
+      },
+      "body": {
+        "ar": "بنحلّه في أقرب وقت.",
+        "en": "We’ll fix it as soon as possible."
+      },
+      "startsAt": "2026-12-31T20:15:56.751Z",
+      "expiresAt": null
+    },
+    {
       "id": "windows-3.1.15-quality",
       "revision": 1,
       "kind": "update",
