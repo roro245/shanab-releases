@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "announcements": [
     {
-      "id": "windows-3.1.16-quality",
-      "revision": 1,
-      "kind": "update",
+      "id": "windows-temporary-outage-20261231",
+      "revision": 2,
+      "kind": "news",
       "title": {
-        "ar": "رجعت ميزة تحسين الفيديو في شنب 3.1.16",
-        "en": "Video enhancement is back in SHANAB 3.1.16"
+        "ar": "فيه عطل مؤقت",
+        "en": "Temporary outage"
       },
       "body": {
-        "ar": "رجعت ميزة تحسين جودة الفيديو. نعتذر لكم عن التأخير، وشكرًا لصبركم. حدّث شنب إلى الإصدار 3.1.16. عند اختيار الرفع عبر كروم، يفتح شنب نافذة مخصّصة ويرفق مقطعك تلقائيًا. راجع المقطع وانشره بنفسك.",
-        "en": "Video enhancement is back. We apologize for the delay and appreciate your patience. Update SHANAB to 3.1.16. When you choose to upload via Chrome, SHANAB opens a dedicated window and attaches your video automatically. You review and publish it yourself."
+        "ar": "بنحلّه في أقرب وقت.",
+        "en": "We’ll fix it as soon as possible."
       },
-      "startsAt": "2026-12-31T21:28:19.488Z",
+      "startsAt": "2027-01-01T11:57:52.900Z",
       "expiresAt": null
     },
     {
